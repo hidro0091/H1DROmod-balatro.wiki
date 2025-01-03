@@ -1,1 +1,1 @@
-# SPOILER WARNING: This wiki is meant for showing you ALLLL the stuff I make.... so spoilers ahead! CONTINUE IF YOU DARE >:)
+## SPOILER WARNING: This wiki is meant for showing you ALLLL the stuff I make.... so spoilers ahead! CONTINUE IF YOU DARE >:)
